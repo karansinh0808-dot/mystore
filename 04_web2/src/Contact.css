@@ -1,0 +1,81 @@
+/* Color Palette Settings */
+.text-orange {
+  color: #f28123 !important;
+}
+
+.text-dark-blue {
+  color: #051922;
+}
+
+/* Typography styles */
+.main-heading {
+  font-size: 2rem;
+  letter-spacing: -0.5px;
+}
+
+.description-text {
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+/* Custom Styled Input Form Fields */
+.custom-input {
+  border: 1px solid #ebebeb;
+  border-radius: 5px;
+  padding: 15px;
+  font-size: 0.95rem;
+  color: #051922;
+  box-shadow: none !important;
+  transition: border-color 0.3s ease;
+}
+
+.custom-input:focus {
+  border-color: #f28123;
+}
+
+.custom-input::placeholder {
+  color: #999;
+}
+
+.textarea-input {
+  resize: none;
+}
+
+/* Submit Action Button styling */
+.btn-submit {
+  background-color: #f28123;
+  color: #fff;
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  padding-left: 30px !important;
+  padding-right: 30px !important;
+  transition: all 0.3s ease;
+}
+
+.btn-submit:hover {
+  background-color: #051922;
+  color: #f28123;
+}
+
+/* Sidebar Box Container Design */
+.info-sidebar {
+  background-color: #fbfbfb;
+  border-radius: 5px;
+}
+
+.info-title {
+  font-size: 1.2rem;
+  letter-spacing: -0.3px;
+}
+
+.info-content {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* Responsive Overrides */
+@media (max-width: 768px) {
+  .main-heading {
+    font-size: 1.65rem;
+  }
+}

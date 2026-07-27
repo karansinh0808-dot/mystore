@@ -1,0 +1,54 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Content */
+
+.course-content2 {
+  max-width: 1150px;
+  display: flex;
+  margin-left: 310px;
+  gap: 120px;
+}
+
+/* Left Card */
+
+.expert-card {
+  width: 410px;
+  height: 425px;
+  border-radius: 18px;
+  background-color:rgb(29, 27, 27);
+  text-align: center;
+  padding-top: 115px;
+}
+
+.expert-card h2 {
+  color: #fff;
+  font-size: 35px;
+  line-height: 1.1;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.expert-card p {
+  color: #fff;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.f-card h3 {
+  font-size: 20px;
+  padding-top: 20px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 10px;
+}
+
+.f-card p {
+  color: #8c8c8c;
+  font-size: 16px;
+  line-height: 1.8;
+}

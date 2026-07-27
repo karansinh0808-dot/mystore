@@ -1,0 +1,31 @@
+.backimg{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTOC6orRxWPn5Nf3gV8DW8XsgzEMKSOgV7YRg&s");
+     color: white;
+     height: 750px;
+     background-repeat: no-repeat;
+     background-position: center;
+     background-size: cover;
+}
+.text-1{
+    text-align: center;
+}
+.master{
+    font-size: 45px;
+    font-family: sans-serif;
+    padding-top:200px;
+}
+.text-2{
+
+    font-size: 18px;
+    line-height: 35px;
+    font-family: sans-serif;
+    margin-top: 35px;
+
+}
+.btn-1{
+    margin-top: 22px;
+    padding: 12px 20px;
+    border: 1px solid white;
+    border-radius: 7px;
+    font-size: 12px;
+}
